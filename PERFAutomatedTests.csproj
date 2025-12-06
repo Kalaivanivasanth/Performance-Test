@@ -1,0 +1,255 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{367ADEE9-F0D7-48C0-9BFF-0F7498EBA7B8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PERFAutomationTests</RootNamespace>
+    <AssemblyName>PERFAutomatedTests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <RuntimeIdentifiers>win;win-x64;win-x86</RuntimeIdentifiers>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{3AC096D0-A1C2-E12C-1390-A8335801FDAB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">15.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+    <ReferencePath>$(ProgramFiles)\Common Files\microsoft shared\VSTT\$(VisualStudioVersion)\UITestExtensionPackages</ReferencePath>
+    <IsCodedUITest>False</IsCodedUITest>
+    <TestProjectType>UnitTest</TestProjectType>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <LangVersion>13.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>13.0</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>13.0</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FluentAssertions">
+      <HintPath>..\..\..\..\.nuget\packages\fluentassertions\6.11.0\lib\net47\FluentAssertions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="UIAutomationTypes" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataObjects\APILoadCallOffData.cs" />
+    <Compile Include="DataObjects\APILoadManifestData.cs" />
+    <Compile Include="DataObjects\BulkUpdatesData.cs" />
+    <Compile Include="DataObjects\CompleteJobDischargeTestData.cs" />
+    <Compile Include="DataObjects\ControlData.cs" />
+    <Compile Include="DataObjects\InvoicingData.cs" />
+    <Compile Include="DataObjects\RailReceiveReleaseData.cs" />
+    <Compile Include="DataObjects\RailTestData.cs" />
+    <Compile Include="DataObjects\ScanAppShipLoadReceive.cs" />
+    <Compile Include="DataObjects\TestData.cs" />
+    <Compile Include="InitializationClass.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TestCases\Performance Tests\60961 - Performance Testing the Truck Gate In and Out process.cs" />
+    <Compile Include="TestCases\Performance Tests\61120 - Performance testing the gate in process using work orders.cs" />
+    <Compile Include="TestCases\Performance Tests\61823 - Performance Testing the Road Release Process.cs" />
+    <Compile Include="TestCases\Performance Tests\62055 - Performance Testing the Rail Receive Process.cs" />
+    <Compile Include="TestCases\Performance Tests\62136 - Performance Testing the Rail Release Process.cs" />
+    <Compile Include="TestCases\Performance Tests\64129 - Performance Testing the Discharge Process using Work Order Operations Form.cs" />
+    <Compile Include="TestCases\Performance Tests\64688 - Performance Testing the Invoicing Process.cs" />
+    <Compile Include="TestCases\Performance Tests\65894 - Performance Testing the Bulk Updates.cs" />
+    <Compile Include="TestCases\Performance Tests\66329 - Performance Testing the API Load CallOff.cs" />
+    <Compile Include="TestCases\Performance Tests\66687 - Performance Testing the API Load Manifest.cs" />
+    <Compile Include="TestCases\Performance Tests\66688 - Performance Testing the EUPScanAppShipLoad.cs" />
+    <Compile Include="TestCases\Performance Tests\66689 - Performance Testing the EUPScanAppShipReceive.cs" />
+    <Compile Include="TestCases\Performance Tests\66838 - QTS - CASH API Performance.cs" />
+    <Compile Include="TestCases\Performance Tests\DummyTestManu.cs" />
+    <Compile Include="TestCases\Playground\DataSourceTesting.cs" />
+    <Compile Include="TestCases\Playground\DateTesting.cs" />
+    <Compile Include="TestCases\Playground\JMeterTesting.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Codeuctivity.ImageSharpCompare">
+      <Version>2.0.155</Version>
+    </PackageReference>
+    <PackageReference Include="DateTimeExtensions">
+      <Version>5.6.1</Version>
+    </PackageReference>
+    <PackageReference Include="FlaUI.Core">
+      <Version>5.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="FluentAssertions">
+      <Version>6.11.0</Version>
+    </PackageReference>
+    <PackageReference Include="HtmlAgilityPack">
+      <Version>1.11.46</Version>
+    </PackageReference>
+    <PackageReference Include="MSTest.TestAdapter">
+      <Version>3.4.3</Version>
+    </PackageReference>
+    <PackageReference Include="MSTest.TestFramework">
+      <Version>3.4.3</Version>
+    </PackageReference>
+    <PackageReference Include="PDFClown.NET">
+      <Version>2.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="Selenium.WebDriver.ChromeDriver">
+      <Version>140.0.7339.8200</Version>
+    </PackageReference>
+    <PackageReference Include="Selenium.WebDriver.GeckoDriver">
+      <Version>0.33.0</Version>
+    </PackageReference>
+    <PackageReference Include="SimWinMouse">
+      <Version>1.0.2</Version>
+    </PackageReference>
+    <PackageReference Include="Svg.Core">
+      <Version>3.0.49.2</Version>
+    </PackageReference>
+    <PackageReference Include="Tesseract">
+      <Version>4.1.1</Version>
+    </PackageReference>
+    <PackageReference Include="Tesseract.Drawing">
+      <Version>4.1.1</Version>
+    </PackageReference>
+    <PackageReference Include="Threenine.LinqToCsv">
+      <Version>1.6.0</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="ConfigSettings\NAVHMAST.runsettings">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ConfigSettings\NAVTMAST.runsettings">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="ConfigSettings\PERFLAB.runsettings">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.lock.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DataFiles\DataFiles.csproj">
+      <Project>{aca0fa54-4c12-4012-b3ba-e127ba9e4ce6}</Project>
+      <Name>DataFiles</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataObjects\DataObjects.csproj">
+      <Project>{8090af81-4498-4ebb-9c57-ee5220057124}</Project>
+      <Name>DataObjects</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HardcodedData\HardcodedData.csproj">
+      <Project>{bf0b2a7c-33d6-4313-87cc-188d6c31374a}</Project>
+      <Name>HardcodedData</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LoadriteSimulator\LoadriteSimulator.csproj">
+      <Project>{CC62037F-2106-434F-9DC1-BA1748D485F9}</Project>
+      <Name>LoadriteSimulator</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNAndroidForms\MTNAndroidForms.csproj">
+      <Project>{8b718ce0-73c7-49d4-85e2-edb174099615}</Project>
+      <Name>MTNAndroidForms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNAndroid\MTNAndroidXamarin.csproj">
+      <Project>{13285A45-8731-4572-AD2B-458F724D7664}</Project>
+      <Name>MTNAndroidXamarin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNArguments\MTNArguments.csproj">
+      <Project>{306E302C-C9BA-45C8-BB66-4644F4FB5FE9}</Project>
+      <Name>MTNArguments</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNBaseClasses\MTNBaseClasses.csproj">
+      <Project>{90902E29-9375-4011-891B-8587AC7659E1}</Project>
+      <Name>MTNBaseClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNDesktopFlaUI\MTNDesktopFlaUI.csproj">
+      <Project>{8edd57e4-abcf-477e-8bab-db5ca1fbec90}</Project>
+      <Name>MTNDesktopFlaUI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNForms\MTNForms.csproj">
+      <Project>{d42acea9-cfb5-4ed0-91c7-bdda753d8b82}</Project>
+      <Name>MTNForms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNGlobal\MTNGlobal.csproj">
+      <Project>{1d66aabe-eb44-4063-a922-4a1006f14232}</Project>
+      <Name>MTNGlobal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNKioskForms\MTNKioskForms.csproj">
+      <Project>{7ef9d962-d4c9-4872-8bab-773a43da4c52}</Project>
+      <Name>MTNKioskForms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNKiosk\MTNKioskFlaUI.csproj">
+      <Project>{fec1f209-54d0-4179-bcc1-40c00a68f063}</Project>
+      <Name>MTNKioskFlaUI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNLoadriteFlaUI\MTNLoadriteFlaUI.csproj">
+      <Project>{405AE11B-CBDF-4A07-BDE6-FE97492B7962}</Project>
+      <Name>MTNLoadriteFlaUI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNLoadrite\MTNLoadriteForms.csproj">
+      <Project>{E6C80886-CEE8-4ED2-9CF7-D10AA8A75F2F}</Project>
+      <Name>MTNLoadriteForms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNUtilityClasses\MTNUtilityClasses.csproj">
+      <Project>{337a2f83-a33c-44ea-9ed3-7ae4ee20ae0b}</Project>
+      <Name>MTNUtilityClasses</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNWebPages\MTNWebPages.csproj">
+      <Project>{6e59597b-6d95-47f1-be99-725c8dbdaa01}</Project>
+      <Name>MTNWebPages</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNWebSelenium\MTNWebSelenium.csproj">
+      <Project>{aff60699-cd03-43e1-affb-fd0165604ee8}</Project>
+      <Name>MTNWebSelenium</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MTNWindowDialogs\MTNWindowDialogs.csproj">
+      <Project>{ac715ff3-6e77-4774-aa6f-282666f85fb4}</Project>
+      <Name>MTNWindowDialogs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ContentWithTargetPath Include="$(SolutionDir)MTNAutomatedTests\ExternalLibraries\Tesseract\*.*" CopyToOutputDirectory="Always" TargetPath="tessdata\%(Filename)%(Extension)" />
+  </ItemGroup>
+  <Import Project="$(VSToolsPath)\TeamTest\Microsoft.TestTools.targets" Condition="Exists('$(VSToolsPath)\TeamTest\Microsoft.TestTools.targets')" />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
